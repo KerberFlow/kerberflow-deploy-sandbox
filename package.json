@@ -1,0 +1,9 @@
+{
+  "name": "kerberflow-deploy-sandbox",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": { "bindings": { "KF_TEST_SECRET": { "description": "Use apenas um valor ficticio para este teste. Nunca use uma credencial real." } } }
+}
